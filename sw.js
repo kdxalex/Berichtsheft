@@ -1,5 +1,5 @@
 // Offline-Cache: erst Netz, bei Fehler der gespeicherte Stand
-const CACHE = 'berichtsheft-v1';
+const CACHE = 'berichtsheft-v2';
 const FILES = ['./', 'index.html', 'jszip.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
